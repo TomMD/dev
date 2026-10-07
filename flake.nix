@@ -57,6 +57,7 @@
             packages = [
               pkgs.lean4
               pkgs.elan
+              pkgs.gnumake
             ];
           };
 
