@@ -16,6 +16,15 @@
           pkgs = nixpkgs.legacyPackages.${system};
           galois = galois-flakes.packages.${system};
         in {
+          basic = pkgs.mkShell {
+            packages = [
+              pkgs.gnumake
+              pkgs.autoconf
+              pkgs.automake
+              pkgs.cmake
+            ];
+          };
+
           haskell = pkgs.mkShell {
             packages = [
               pkgs.ghc
